@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<esportistes>
+  <esportista>
+    <esport Atletisme />
+    <nom> Jesse Owens </nom>
+  <esportista>
+    <esport Natació />
+    <nom> Mark Spitz </nom>
+  </esportista>
+</esportistes>
